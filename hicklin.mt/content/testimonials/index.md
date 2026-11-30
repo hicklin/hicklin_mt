@@ -10,6 +10,17 @@ template = "info-page.html"
 These are people I have worked with, quoted with their permission. Where a quote refers to
 work on this site, I have linked the case study, so you can read about the thing being described.
 
+> William Hicklin played an important role in the successful development of our project,
+> contributing significantly to the firmware and establishing the technical specification for
+> the device and communication between the device and our cloud platform. William consistently
+> demonstrated professionalism, strong technical thinking, and an ability to bring new ideas to
+> the project. He approached his work with enthusiasm and a very positive attitude, and we
+> greatly valued his contribution.
+
+<cite>Alan McCall — CTO, Sensoteq</cite>
+
+That is [the ultrasonic data-logger](@/projects/sensoteq/index.md).
+
 > Whenever I have reviewed his PRs I am always impressed by the extensive and comprehensive
 > tests he writes to complement the code, as well as the clear and thorough documentation he
 > includes. A recent example of his thoroughness is in his contributions to the open-source
