@@ -46,6 +46,21 @@ review thread shows the part he is describing.
 
 That is [the robotic vacuum device type](@/projects/matter-rvc-device-type/index.md).
 
+> I found him very open to new ideas, very free to make suggestions, very active and
+> responsive, exceptionally attentive to details, and very hard working. I especially
+> appreciated the effort he put into thinking things through, into learning new things and
+> into taking the time to patiently explain very complicated issues and solutions. It was
+> also clear that his collaboration with highly senior architects (Apple's and Google's)
+> was also highly regarded and very productive.
+
+<cite>Petru Lauric — Senior Principal Software Engineer, iRobot</cite>
+
+That is [the Service Area cluster](@/projects/matter-service-area/index.md). Petru owned its
+specification, as well as those for [the robotic vacuum device
+type](@/projects/matter-rvc-device-type/index.md) and [Mode
+Base](@/projects/matter-derived-clusters/index.md), so he saw the work from the other side of
+the standard.
+
 > You are always trying to improve the way we work which has a big effect in the wider team —
 > for example I believe you were one of the driving forces behind the adoption of Golang in
 > [the team]. You are fantastic at considering the implications of requirements and
