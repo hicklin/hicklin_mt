@@ -101,6 +101,9 @@ strength of the contributions.
 
 I am still working on `rs-matter` — currently a refactor of its error-handling API.
 
+The project's lead developer has [written about this work](@/testimonials/index.md) on the
+testimonials page.
+
 ## Evidence
 
 All merged, in a public repository.

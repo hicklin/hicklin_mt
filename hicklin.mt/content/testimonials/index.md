@@ -61,6 +61,17 @@ type](@/projects/matter-rvc-device-type/index.md) and [Mode
 Base](@/projects/matter-derived-clusters/index.md), so he saw the work from the other side of
 the standard.
 
+> William architected the overall design of the app clusters in rs-matter and then implemented
+> some of the trickiest ones, like level-control, color-control, on-off, and others, including
+> how these clusters affect each other, which is one of the harder parts of the spec. His
+> expertise with application clusters from the Matter C++ SDK, saved us a lot of guesswork. He
+> now leads the refactoring of the error handling across all rs-matter crates.
+
+<cite>Ivan Markov — Sysgrok Ltd</cite>
+
+Ivan is the lead developer and maintainer of `rs-matter`. That is
+[the cluster patterns work](@/projects/rs-matter-cluster-patterns/index.md).
+
 > You are always trying to improve the way we work which has a big effect in the wider team —
 > for example I believe you were one of the driving forces behind the adoption of Golang in
 > [the team]. You are fantastic at considering the implications of requirements and
